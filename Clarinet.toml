@@ -1,0 +1,23 @@
+[project]
+name = "arboreal-heritage-ledger"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+cache_dir = "/home/runner/workspace/arboreal-heritage-ledger/./.requirements"
+boot_contracts = ["pox", "costs-v2", "bns"]
+[contracts.arboreal-heritage-ledger]
+path = "contracts/arboreal-heritage-ledger.clar"
+
+[repl]
+costs_version = 2
+parser_version = 2
+
+[repl.analysis]
+passes = ["check_checker"]
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
